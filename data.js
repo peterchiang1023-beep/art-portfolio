@@ -297,11 +297,24 @@ window.WORKS = [
   {
     id: "woyzeck",
     title: "WOYZECK",
-    year: 2022,
+    year: 2021,
     roles: ["Writer", "Director"],
     disciplines: ["Directing", "Film"],
-    form: "Animation",
+    form: "Animation, 4 min",
+    video: "FTBlZY8sPgA",
+    videoLabel: "Film",
+    gallery: [
+      "images/woyzeck/01.jpg", "images/woyzeck/02.jpg", "images/woyzeck/03.jpg",
+      "images/woyzeck/04.jpg", "images/woyzeck/05.jpg", "images/woyzeck/06.jpg",
+      "images/woyzeck/07.jpg", "images/woyzeck/08.jpg", "images/woyzeck/09.jpg",
+    ],
+    photoCredit: "Stills from the film",
     summary: "An animated Woyzeck.",
+    creditGroups: [
+      ["Short film · 2021", [
+        ["Created by", "Chiang Cheng-Te"],
+      ]],
+    ],
   },
   {
     id: "remember-i-wish",
