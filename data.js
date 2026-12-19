@@ -252,12 +252,41 @@ window.WORKS = [
   {
     id: "kill-the-banana-trees",
     title: "Kill the Banana Trees",
-    year: 2022,
+    originalTitle: "殺死香蕉樹",
+    year: 2021,
     roles: ["Writer", "Director"],
     disciplines: ["Directing", "Film"],
-    form: "Short film",
+    form: "Short film, 17 min",
     award: "Screened at the Edinburgh Taiwan Arts Festival 2022",
+    video: "XAS_30ESyl8",
+    videoLabel: "Film",
+    gallery: [
+      "images/kill-the-banana-trees/01.jpg", "images/kill-the-banana-trees/02.jpg", "images/kill-the-banana-trees/03.jpg",
+      "images/kill-the-banana-trees/04.jpg", "images/kill-the-banana-trees/05.jpg", "images/kill-the-banana-trees/06.jpg",
+      "images/kill-the-banana-trees/07.jpg", "images/kill-the-banana-trees/08.jpg", "images/kill-the-banana-trees/09.jpg",
+    ],
+    photoCredit: "Stills from the film",
     summary: "Short film, screened at the Edinburgh Taiwan Arts Festival.",
+    source: "Adapted from the short story “Kill the Banana Trees” (〈殺死香蕉樹〉) by Chiu Chang-Ting (邱常婷), from her collection New Gods (《新神》).",
+    // Credits translated from the Chinese credits on YouTube. Names are romanised with the
+    // original characters kept; the artist should check the spellings people use themselves.
+    creditGroups: [
+      ["Short film · 2021", [
+        ["Writer & director", "Chiang Cheng-Te"],
+        ["Cast", "Lee Yu-Shan (李雨珊)"],
+        ["Voices", "Chen Cheng-Hung (陳政宏), Chan Yun-Hsiang (詹雲翔), Liu Chun-Hao (劉峻豪)"],
+        ["Set & art design", "Chiang Cheng-Te, Wei Chih-Yu (魏芷榆)"],
+        ["Music & sound effects", "Tu Wei-Che (杜瑋哲)"],
+        ["Lighting", "Chen Yu-Ching (陳俞靜)"],
+        ["Assistant director & script supervisor", "Wei Chih-Yu (魏芷榆)"],
+        ["Editing & post-production", "Chiang Cheng-Te"],
+        ["Supervising teacher", "Wang Cheng-Yuan (王正源)"],
+        ["End music", "Erik Satie, Gymnopédie No. 3"],
+        ["Based on", "“Kill the Banana Trees” by Chiu Chang-Ting (邱常婷), from New Gods (《新神》)"],
+        ["Special thanks", "Wang Yao-Ting (王耀霆), Lin Yun-Chi (林芸淇), Lin Yu-Hsuan (林煜軒), Wu Wei-Ke (吳唯克), Chen Tzu-Hui (陳姿卉), Kuo Hui-Chung (郭慧中), Chang Mei-Yueh (張美月), Hsu Kai-Hsun (許凱勛), Hsu Hui-Chueh (許卉玨), Kang Yu (康榆), Fu An (傅安), Hsu Ta-Hsiang (徐大翔), Huang Chi-Huan (黃啟桓), Huang Hsiao-Hsi (黃曉熙), Su Hung-Yi (蘇紘儀)"],
+        ["With thanks to", "Department of Drama and Theatre, National Taiwan University"],
+      ]],
+    ],
   },
   {
     id: "woyzeck",
