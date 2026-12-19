@@ -230,13 +230,19 @@ window.WORKS = [
   },
   {
     id: "symphony-of-schmatz",
+    gallery: [
+      "images/symphony-of-schmatz/01.jpg",
+      "images/symphony-of-schmatz/02.jpg",
+      "images/symphony-of-schmatz/03.jpg",
+    ],
     title: "Symphony of Schmatz",
     year: 2024,
-    roles: ["Actor"],
+    roles: ["Actor (Dylan)"],
     disciplines: ["Film", "Performing"],
-    form: "Film",
+    form: "Short film",
     director: "Allegra Stodolsky",
-    summary: "Independent film.",
+    photoCredit: "Stills from Symphony of Schmatz, dir. Allegra Stodolsky, camera Marcela Mencelová",
+    summary: "Independent short film by Allegra Stodolsky, playing Dylan.",
   },
   {
     id: "tri-kumpani",
