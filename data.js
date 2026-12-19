@@ -182,6 +182,14 @@ window.WORKS = [
   },
   {
     id: "house-of-democracy",
+    gallery: [
+      "images/house-of-democracy/01.jpg",
+      "images/house-of-democracy/02.jpg",
+      "images/house-of-democracy/03.jpg",
+      "images/house-of-democracy/04.jpg",
+      "images/house-of-democracy/05.jpg",
+      "images/house-of-democracy/06.jpg",
+    ],
     title: "House of Democracy",
     year: 2025,
     roles: ["Lead actor"],
@@ -189,6 +197,7 @@ window.WORKS = [
     form: "Film",
     venue: "FAMU International",
     director: "Chih Yu Lin",
+    photoCredit: "Behind-the-scenes photos: @sep.born",
     summary: "Lead role in a FAMU International film.",
   },
   {
