@@ -183,12 +183,16 @@ window.WORKS = [
   {
     id: "house-of-democracy",
     gallery: [
-      "images/house-of-democracy/01.jpg",
+      // the first image is the card cover: the room of drawings
+      "images/house-of-democracy/09.jpg",
       "images/house-of-democracy/02.jpg",
       "images/house-of-democracy/03.jpg",
+      "images/house-of-democracy/08.jpg",
       "images/house-of-democracy/04.jpg",
       "images/house-of-democracy/05.jpg",
+      "images/house-of-democracy/07.jpg",
       "images/house-of-democracy/06.jpg",
+      "images/house-of-democracy/10.jpg",
     ],
     title: "House of Democracy",
     year: 2025,
