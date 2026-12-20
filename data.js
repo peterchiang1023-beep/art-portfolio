@@ -267,9 +267,10 @@ window.WORKS = [
     video: "XAS_30ESyl8",
     videoLabel: "Film",
     gallery: [
-      "images/kill-the-banana-trees/01.jpg", "images/kill-the-banana-trees/02.jpg", "images/kill-the-banana-trees/03.jpg",
+      // the first image is the card cover: the red-candle scene
+      "images/kill-the-banana-trees/07.jpg", "images/kill-the-banana-trees/02.jpg", "images/kill-the-banana-trees/03.jpg",
       "images/kill-the-banana-trees/04.jpg", "images/kill-the-banana-trees/05.jpg", "images/kill-the-banana-trees/06.jpg",
-      "images/kill-the-banana-trees/07.jpg", "images/kill-the-banana-trees/08.jpg", "images/kill-the-banana-trees/09.jpg",
+      "images/kill-the-banana-trees/08.jpg", "images/kill-the-banana-trees/01.jpg", "images/kill-the-banana-trees/09.jpg",
     ],
     photoCredit: "Stills from the film",
     summary: "Short film, screened at the Edinburgh Taiwan Arts Festival.",
